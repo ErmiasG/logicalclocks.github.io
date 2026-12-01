@@ -351,6 +351,9 @@
 
 ### Cloud Installation
 - [AWS - Getting Started](https://docs.hopsworks.ai/latest/setup_installation/aws/getting_started/) ([md](https://docs.hopsworks.ai/latest/setup_installation/aws/getting_started/index.md))
+- [AWS - Private EKS Clusters](https://docs.hopsworks.ai/latest/setup_installation/aws/private_cluster/) ([md](https://docs.hopsworks.ai/latest/setup_installation/aws/private_cluster/index.md))
+- [AWS - Kubernetes Upgrades](https://docs.hopsworks.ai/latest/setup_installation/aws/kubernetes_upgrade/) ([md](https://docs.hopsworks.ai/latest/setup_installation/aws/kubernetes_upgrade/index.md))
+- [AWS - Autoscaling with Karpenter](https://docs.hopsworks.ai/latest/setup_installation/aws/karpenter/) ([md](https://docs.hopsworks.ai/latest/setup_installation/aws/karpenter/index.md))
 - [Azure - Getting Started](https://docs.hopsworks.ai/latest/setup_installation/azure/getting_started/) ([md](https://docs.hopsworks.ai/latest/setup_installation/azure/getting_started/index.md))
 - [GCP - Getting Started](https://docs.hopsworks.ai/latest/setup_installation/gcp/getting_started/) ([md](https://docs.hopsworks.ai/latest/setup_installation/gcp/getting_started/index.md))
 
@@ -376,6 +379,8 @@
 - [HopsFS CSI Driver](https://docs.hopsworks.ai/latest/setup_installation/admin/hopsfs_csi/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/hopsfs_csi/index.md))
 - [Dedicated Node Pools](https://docs.hopsworks.ai/latest/setup_installation/admin/node_pools/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/node_pools/index.md))
 - [Private Registries and Air Gap](https://docs.hopsworks.ai/latest/setup_installation/admin/private_registry/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/private_registry/index.md))
+- [Shared Load Balancers on AWS](https://docs.hopsworks.ai/latest/setup_installation/admin/shared_load_balancers/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/shared_load_balancers/index.md))
+- [Satellite Clusters](https://docs.hopsworks.ai/latest/setup_installation/admin/satellite_clusters/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/satellite_clusters/index.md))
 - [KEDA Autoscaling](https://docs.hopsworks.ai/latest/setup_installation/admin/keda/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/keda/index.md))
 - [Envoy Gateway](https://docs.hopsworks.ai/latest/setup_installation/admin/envoy_gateway/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/envoy_gateway/index.md))
 - [LLM Gateway](https://docs.hopsworks.ai/latest/setup_installation/admin/llm_gateway/) ([md](https://docs.hopsworks.ai/latest/setup_installation/admin/llm_gateway/index.md))
