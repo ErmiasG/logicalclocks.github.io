@@ -17,7 +17,7 @@ For a fire-and-forget run that does a job and exits, use [Agent Tasks][how-to-ru
 
 ## Where to find it in the UI
 
-In the project sidebar, go to **Agents** and then **Agent Deployments**.
+In the project sidebar, go to **AI** and then **Agent Deployments**.
 Each agent's page shows its status, logs and configuration, its traces, and an **Evaluation** tab for its suites, monitors and analysis.
 **Chat in panel** at the top opens a chat panel beside the page to talk to it, and **Open in chat app** opens its [chat app][share-an-agent-through-a-chat-app].
 
@@ -83,6 +83,7 @@ print(reply.text)
 The entry is a `.py` file, or a directory with a `pyproject.toml` that is built as a package.
 `deploy_agent` creates the agent on the first call and updates it on the next ones.
 It leaves the agent's running state alone, so after changing the code call `agent.restart()` to roll a running agent onto it.
+An agent built on `AgentApp` with no stored memory policy is given one with every tier on, see [Agent Memory][agent-memory]; pass `memory=False` to deploy it without.
 `requirements` are installed into `environment`, a Python environment of the project that is created when it does not exist yet.
 
 The same lifecycle from the terminal:
@@ -100,6 +101,8 @@ hops agent delete support_agent --yes
 ```
 
 Run `hops agent list` first to confirm that authentication and serving are reachable.
+
+Deleting an agent deletes its traces, memory, feedback and evaluation results with it, see [what deleting an agent deletes][what-deleting-an-agent-deletes].
 
 ### Framework and chat contract
 
@@ -697,6 +700,8 @@ The first traced deployment in a project creates four feature groups in its feat
 - `otel_span_attributes`, span attributes as key-value pairs;
 - `otel_events`, span events;
 - `otel_event_attributes`, event attributes as key-value pairs.
+
+Hopsworks keeps these apart from the project's own feature groups, and deletes an agent's traces when the agent is deleted, see [Agent Data][agent-data].
 
 `otel_tracing_storage` chooses where traces are written:
 
